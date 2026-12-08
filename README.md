@@ -67,16 +67,16 @@ I'm most interested in the overlap between **data science, machine learning and 
 
 ## Featured Projects
 
-📸 **[Snap Class: Computer Vision Attendance App](https://github.com/YOUR_GITHUB_USERNAME/snap-class)** · `Python · NumPy · dlib · Streamlit` · [🔴 Live demo](https://YOUR_LIVE_DEMO_URL)
+📸 **[Snap Class: Computer Vision Attendance App](https://github.com/Diya-Sharma-DS/snapclass)** · `Python · NumPy · dlib · Streamlit` · [🔴 Live demo](https://YOUR_LIVE_DEMO_URL)
 End-to-end pipeline (image ingestion → face detection → matching → attendance output). Caching face encodings keeps inference **under 2 seconds per photo** for classes of up to 40 students. Shipped a live Streamlit interface for non-technical users, using consented test data only, with no persistent storage and documented GDPR / UK DPA compliance notes.
 
 🛡️ **Honours Dissertation: Vulnerability Assessment in Large Language Models** · `LLM Security · Prompt Injection · Adversarial Testing`
 Designed and ran a structured testing methodology to evaluate how prompt injection and adversarial inputs can bypass safeguards or expose sensitive data in production LLM systems, and documented the findings in a formal research report.
 
-🎮 **[Oreo Escape: 2D Platformer](https://github.com/YOUR_GITHUB_USERNAME/oreo-escape)** · `C++ · SFML`
+🎮 **[Oreo Escape: 2D Platformer](https://github.com/Diya-Sharma-DS/EscapeOreo)** · `C++ · SFML`
 Co-developed in a two-person team, personally owning the core gameplay systems: player movement, physics and collision detection. Contributed to a custom engine layer on top of SFML (entity-based architecture, sprite animation, level/state transitions) and to the full game design document.
 
-🐞 **[Bug Tracking Application](https://github.com/YOUR_GITHUB_USERNAME/bug-tracker)** · `C# · Razor Pages · SQL`
+🐞 **[Bug Tracking Application](https://github.com/Diya-Sharma-DS/BugTracker)** · `C# · Razor Pages · SQL`
 Spotted a gap in IT service management workflows and took the project from concept to delivery: designed the database schema and built the app, replacing manual tracking with real-time visibility of open actions and technical risks.
 
 ---
