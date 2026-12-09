@@ -1,4 +1,4 @@
-# Hi, I'm Diya 👋
+# Hi, I'm Diya 🤗
 
 **Computer Science Student @ Edinburgh Napier University · Software Engineering, AI & Security**
 
